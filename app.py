@@ -2,7 +2,7 @@ from flask import Flask
 
 app = Flask(__name__)
 
-@route("/")
+@app.route("/")
 def index():
 	return "This is the flask application from Git Workflow"
 
